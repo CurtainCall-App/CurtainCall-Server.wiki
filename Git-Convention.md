@@ -2,6 +2,7 @@
   - 첫 배포 전까지는 develop 없이 진행
 - 브랜치명: feature/#<이슈>[-코멘트]
 - feature -> develop : squash merge
+- PR 전 rebase
 - 커밋 유형
   - FEAT : 새로운 기능의 추가
   - FIX: 버그 수정
